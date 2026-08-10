@@ -18,20 +18,7 @@ and progress tracking, built on React + FastAPI + MySQL + Google Gemini.
 | 9 | Progress Dashboard | ✅ Complete (stats + Chart.js line chart) |
 | 10 | Deployment (Vercel + AWS) | ✅ Configs included, see below |
 
-## ⚠️ Before you push this anywhere
 
-The original repo had a **live Postgres connection string and a Gemini API
-key committed in `backend/.env`**. Both have been replaced with placeholders
-in this version, but the real values are still visible in your git history.
-
-1. **Rotate both credentials now** — revoke the old Gemini key in
-   [Google AI Studio](https://aistudio.google.com/app/apikey) and reset the
-   database password.
-2. `backend/.env` is now git-ignored — fill it in locally with new secrets,
-   never commit it.
-3. If this repo is public, consider scrubbing history with
-   [`git filter-repo`](https://github.com/newren/git-filter-repo) or simply
-   creating a fresh repo, since old commits still contain the leaked values.
 
 ## Project structure
 
